@@ -6,8 +6,6 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&lines=AI+%26+Machine+Learning+Enthusiast;Software+Developer;Electronics+Engineer;Building+Projects+%26+Solving+Problems;Always+Learning+Something+New" />
 
-<img src="https://ghstats.dev/api/card?username=smarthsharma07&theme=nightowl" alt="GitHub Stats Card" />
-<img src="https://ghstats.dev/api/langs?username=smarthsharma07&theme=midnight" alt="Top Languages" />
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge\&logo=cplusplus\&logoColor=white)
@@ -17,6 +15,10 @@
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)
+
+
+<img src="https://ghstats.dev/api/card?username=smarthsharma07&theme=nightowl" alt="GitHub Stats Card" />
+<img src="https://ghstats.dev/api/langs?username=smarthsharma07&theme=midnight" alt="Top Languages" />
 
 </div>
 

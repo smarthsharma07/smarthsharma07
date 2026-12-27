@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="144" viewBox="0 0 1080 144" role="img" aria-labelledby="title desc">
+  <title id="title">How I approach engineering</title>
+  <desc id="desc">Three connected stages: observe, understand, build.</desc>
+  <defs>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#66E3D0"/><stop offset="1" stop-color="#86B6FF"/></linearGradient>
+  </defs>
+  <rect width="1080" height="144" rx="14" fill="#0D141D" stroke="#263747"/>
+  <g font-family="JetBrains Mono,Consolas,monospace">
+    <g transform="translate(42 26)">
+      <rect width="270" height="92" rx="9" fill="#13212D" stroke="#37675F"/>
+      <text x="20" y="27" font-size="10" letter-spacing="2" fill="#66E3D0">01 / INPUT</text>
+      <text x="20" y="58" font-size="24" font-weight="700" fill="#E6EEF5">OBSERVE</text>
+      <text x="20" y="77" font-size="10" fill="#8FA8BB">data · signals · problems</text>
+    </g>
+    <path d="M322 72H390" stroke="url(#line)" stroke-width="2"/>
+    <path d="M382 65L390 72L382 79" fill="none" stroke="#86B6FF" stroke-width="2"/>
+    <g transform="translate(405 26)">
+      <rect width="270" height="92" rx="9" fill="#13212D" stroke="#435B83"/>
+      <text x="20" y="27" font-size="10" letter-spacing="2" fill="#86B6FF">02 / PROCESS</text>
+      <text x="20" y="58" font-size="24" font-weight="700" fill="#E6EEF5">UNDERSTAND</text>
+      <text x="20" y="77" font-size="10" fill="#8FA8BB">models · logic · trade-offs</text>
+    </g>
+    <path d="M685 72H753" stroke="url(#line)" stroke-width="2"/>
+    <path d="M745 65L753 72L745 79" fill="none" stroke="#86B6FF" stroke-width="2"/>
+    <g transform="translate(768 26)">
+      <rect width="270" height="92" rx="9" fill="#13212D" stroke="#866445"/>
+      <text x="20" y="27" font-size="10" letter-spacing="2" fill="#F0A35E">03 / OUTPUT</text>
+      <text x="20" y="58" font-size="24" font-weight="700" fill="#E6EEF5">BUILD</text>
+      <text x="20" y="77" font-size="10" fill="#8FA8BB">tools · products · experiments</text>
+    </g>
+  </g>
+</svg>

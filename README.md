@@ -102,8 +102,8 @@ I keep the stack practical and choose tools around the problem.
   <summary><b>GitHub statistics</b></summary>
   <br/>
   <div align="center">
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=smarthsharma07&show_icons=true&hide_border=true&bg_color=0D141D&title_color=66E3D0&icon_color=F0A35E&text_color=C7D7E8&rank_icon=github" alt="GitHub statistics" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smarthsharma07&layout=compact&hide_border=true&bg_color=0D141D&title_color=66E3D0&text_color=C7D7E8" alt="Most used languages" />
+    <img height="165" src="https://github-languages-card.vercel.app/api/top-languages?username=smarthsharma07&theme=ocean" alt="GitHub statistics" />
+    
   </div>
 </details>
 
